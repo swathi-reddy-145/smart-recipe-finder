@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍽️ Smart Recipe Finder</h1>
+    <p>Enter ingredients you have (example: chicken, egg, rice)</p>
+    <input type="text" id="searchInput" placeholder="Enter ingredients...">
+</header>
+
+<div class="container" id="recipeContainer">
+
+    <!-- Chicken recipes -->
+    <div class="recipe-card" data-ingredients="chicken rice masala">
+        <h2>Chicken Biryani</h2>
+        <p>Made with chicken, rice, spices.</p>
+    </div>
+
+    <div class="recipe-card" data-ingredients="chicken onion tomato spices">
+        <h2>Chicken Curry</h2>
+        <p>Chicken cooked in thick gravy.</p>
+    </div>
+
+    <!-- Egg recipes -->
+    <div class="recipe-card" data-ingredients="egg onion tomato masala">
+        <h2>Egg Curry</h2>
+        <p>Delicious egg gravy.</p>
+    </div>
+
+    <div class="recipe-card" data-ingredients="egg rice oil pepper">
+        <h2>Egg Fried Rice</h2>
+        <p>Quick and tasty fried rice.</p>
+    </div>
+
+    <!-- Paneer recipes -->
+    <div class="recipe-card" data-ingredients="paneer butter tomato cream">
+        <h2>Paneer Butter Masala</h2>
+        <p>Creamy paneer curry.</p>
+    </div>
+
+    <div class="recipe-card" data-ingredients="paneer curd masala">
+        <h2>Paneer Tikka</h2>
+        <p>Smoky grilled paneer.</p>
+    </div>
+
+    <!-- Rice / Veg recipes -->
+    <div class="recipe-card" data-ingredients="rice vegetables peas masala">
+        <h2>Veg Pulao</h2>
+        <p>Light and healthy rice.</p>
+    </div>
+
+    <!-- Sweet recipes -->
+    <div class="recipe-card" data-ingredients="milk sugar flour ghee">
+        <h2>Gulab Jamun</h2>
+        <p>Soft sweet balls soaked in syrup.</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
